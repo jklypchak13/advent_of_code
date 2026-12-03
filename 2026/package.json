@@ -6,7 +6,8 @@
     "build": "tsc",
     "test": "echo \"Error: no test specified\" && exit 1",
     "day1": "npm run build && node dist/solve.js day1",
-    "day2": "npm run build && node dist/solve.js day2"
+    "day2": "npm run build && node dist/solve.js day2",
+    "day3": "npm run build && node dist/solve.js day3"
   },
   "author": "",
   "license": "ISC",
